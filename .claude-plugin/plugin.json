@@ -1,0 +1,9 @@
+{
+  "name": "gaja-work-productivity-suite",
+  "version": "1.0.0",
+  "description": "Professional workflow plugin for AI-powered freelancing and client delivery. Includes the VIBE build framework, freelance proposal writing, LinkedIn B2B research, and custom AI skill creation.",
+  "author": {
+    "name": "Gaja | MustardAI"
+  },
+  "keywords": ["freelance", "proposals", "vibe-framework", "linkedin", "skill-builder", "upwork", "fiverr", "ai-tools"]
+}
